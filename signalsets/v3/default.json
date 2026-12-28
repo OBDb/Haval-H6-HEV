@@ -24,10 +24,10 @@
   ]},
 { "hdr": "782", "rax": "7C2", "fcm1": true, "cmd": {"22": "6303"}, "freq": 0.25, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "H6HEV_FRONT_LEFT_VSS",  "path": "Movement", "fmt": {           "len": 16, "max": 3686.34375, "mul": 0.05625, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
-    {"id": "H6HEV_FRONT_RIGHT_VSS", "path": "Movement", "fmt": {"bix": 16, "len": 16, "max": 3686.34375, "mul": 0.05625, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
-    {"id": "H6HEV_REAR_LEFT_VSS",   "path": "Movement", "fmt": {"bix": 32, "len": 16, "max": 3686.34375, "mul": 0.05625, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"},
-    {"id": "H6HEV_REAR_RIGHT_VSS",  "path": "Movement", "fmt": {"bix": 48, "len": 16, "max": 3686.34375, "mul": 0.05625, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
+    {"id": "H6HEV_FRONT_LEFT_VSS",  "path": "Movement", "fmt": {           "len": 16, "max": 3686.3438, "mul": 0.05625, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
+    {"id": "H6HEV_FRONT_RIGHT_VSS", "path": "Movement", "fmt": {"bix": 16, "len": 16, "max": 3686.3438, "mul": 0.05625, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
+    {"id": "H6HEV_REAR_LEFT_VSS",   "path": "Movement", "fmt": {"bix": 32, "len": 16, "max": 3686.3438, "mul": 0.05625, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"},
+    {"id": "H6HEV_REAR_RIGHT_VSS",  "path": "Movement", "fmt": {"bix": 48, "len": 16, "max": 3686.3438, "mul": 0.05625, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
 { "hdr": "787", "rax": "7C7", "cmd": {"22": "1109"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
@@ -279,27 +279,27 @@
   ]},
 { "hdr": "7E0", "cmd": {"22": "0107"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "H6HEV_OIL_T", "path": "Engine", "fmt": { "len": 16, "max": 1262.793795, "min": -273.15, "mul": 0.023437, "add": -273.15, "unit": "celsius" }, "name": "Oil temperature", "suggestedMetric": "engineOilTemperature"}
+    {"id": "H6HEV_OIL_T", "path": "Engine", "fmt": { "len": 16, "max": 1262.7938, "min": -273.15, "mul": 0.023437, "add": -273.15, "unit": "celsius" }, "name": "Oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "010F"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "H6HEV_BOOST_PRESSURE_ACTUAL", "path": "Engine", "fmt": { "len": 16, "max": 511.9921875, "div": 128, "unit": "kilopascal" }, "name": "Boost pressure, actual", "suggestedMetric": "absoluteBoostPressure"}
+    {"id": "H6HEV_BOOST_PRESSURE_ACTUAL", "path": "Engine", "fmt": { "len": 16, "max": 511.9922, "div": 128, "unit": "kilopascal" }, "name": "Boost pressure, actual", "suggestedMetric": "absoluteBoostPressure"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "0111"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "H6HEV_FUEL_FLOW", "path": "Fuel", "fmt": { "len": 16, "max": 281.2473846, "mul": 0.00429156, "unit": "liters" }, "name": "Fuel flow"}
+    {"id": "H6HEV_FUEL_FLOW", "path": "Fuel", "fmt": { "len": 16, "max": 281.2474, "mul": 0.00429156, "unit": "liters" }, "name": "Fuel flow"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "0112"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "H6HEV_BOOST_PRESSURE_TARGET", "path": "Engine", "fmt": { "len": 16, "max": 511.9921875, "div": 128, "unit": "kilopascal" }, "name": "Boost pressure, target"}
+    {"id": "H6HEV_BOOST_PRESSURE_TARGET", "path": "Engine", "fmt": { "len": 16, "max": 511.9922, "div": 128, "unit": "kilopascal" }, "name": "Boost pressure, target"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "0113"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "H6HEV_TURBOCHARGER_INLET_PRESSURE", "path": "Engine", "fmt": { "len": 16, "max": 511.9921875, "div": 128, "unit": "kilopascal" }, "name": "Turbocharger inlet pressure"}
+    {"id": "H6HEV_TURBOCHARGER_INLET_PRESSURE", "path": "Engine", "fmt": { "len": 16, "max": 511.9922, "div": 128, "unit": "kilopascal" }, "name": "Turbocharger inlet pressure"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "0114"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "H6HEV_TURBOCHARGER_INLET_T", "path": "Engine", "fmt": { "len": 16, "max": 1262.793795, "min": -273.15, "mul": 0.023437, "add": -273.15, "unit": "celsius" }, "name": "Turbocharger inlet temperature"}
+    {"id": "H6HEV_TURBOCHARGER_INLET_T", "path": "Engine", "fmt": { "len": 16, "max": 1262.7938, "min": -273.15, "mul": 0.023437, "add": -273.15, "unit": "celsius" }, "name": "Turbocharger inlet temperature"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "0132"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
@@ -307,11 +307,11 @@
   ]},
 { "hdr": "7E0", "cmd": {"22": "016A"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "H6HEV_BOOST_PRESSURE_VALUE", "path": "Engine", "fmt": { "len": 16, "max": 511.9921875, "div": 128, "unit": "kilopascal" }, "name": "Boost pressure", "suggestedMetric": "absoluteBoostPressure"}
+    {"id": "H6HEV_BOOST_PRESSURE_VALUE", "path": "Engine", "fmt": { "len": 16, "max": 511.9922, "div": 128, "unit": "kilopascal" }, "name": "Boost pressure", "suggestedMetric": "absoluteBoostPressure"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "016D"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "H6HEV_INJECTION_PULSE_WIDTH", "path": "Engine", "fmt": { "len": 32, "max": 4294967.2949999999, "div": 1000, "unit": "milliseconds" }, "name": "Injection pulse width"}
+    {"id": "H6HEV_INJECTION_PULSE_WIDTH", "path": "Engine", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "milliseconds" }, "name": "Injection pulse width"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "0170"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
